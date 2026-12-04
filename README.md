@@ -17,7 +17,7 @@ Ce qui est important pour ce public : L'action, thème psychologique, horreur
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| ... | ... | ... | ... |
+| Backrooms | Atmosphère, production design | rythme irrégulier, arc des personnages trop vite ou moins développé | ... |
 | ... | ... | ... | ... |
 
 ## 2. Le concept
