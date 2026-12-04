@@ -11,19 +11,19 @@ Phrase choc : ...
 
 Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : 16+
 
-Ce qui est important pour ce public : L'action, thème psychologique, horreur
+Ce qui est important pour ce public : L'action, thème de trauma, horreur
 
 ### La concurrence
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| Backrooms | Atmosphère, production design | rythme irrégulier, arc des personnages trop vite ou moins développé | ... |
-| ... | ... | ... | ... |
+| Backrooms | Atmosphère, production design | rythme irrégulier, arc des personnages trop vite ou moins développé | Une série pour bien développer les personnages et donner un bon rythme entre chaque épisodes |
+| Exit 8 | Simple, psychologique horreur | minimaliste, répétitive | Gros univers, plusieurs différents thèmes |
 
 ## 2. Le concept
 
-- Une phrase (logline : un personnage, un objectif, un obstacle) : ...
-- Format (long métrage, série de ... épisodes de ... minutes, capsules) : ...
+- Une phrase (logline : un personnage, un objectif, un obstacle) : Tristan essaye d'arrêter l'antagoniste Glytch avant qu'il trouve un moyen de rentrer dans son monde.
+- Format (long métrage, série de ... épisodes de ... minutes, capsules) : Série de 
 - Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : ...
 
 ### Les éléments importants appliqués au projet
