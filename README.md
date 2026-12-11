@@ -40,7 +40,7 @@ Ce qui est important pour ce public : L'action, thème de trauma, horreur
     - Description (physique et psychologique) : Garçon de 14 ans, il est 165 cm de hauteur, cheveux court châtain clair et des franges qui cache ses yeux, une peau pâle et des yeux bleu-vert. Il est introverti, prudent et il essaye de garder son courage même quand il a peur.
     - Son désir (ce qu'il veut) : Vivre une vie normale et sans soucie.
     - Son besoin (ce qu'il lui faut) : Le couteau automatique pour tuer Glytch
-    - Son évolution : Plus confidant et courageux pour aider des personnes mais il développe la scopophobie, la peur de se faire regarder ou fixé.
+    - Son évolution : Plus confidant et courageux mais il développe la scopophobie, la peur de se faire regarder ou fixé.
 - **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : Entre le monde moderne au États-Unis en 2003 et le monde de Veilcore. Il y a des monstres et entités du monde de Veilcore. 
 - **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : Un cadrage d'ensemble et plan moyen, un éclairage sombre et neutre, un rythme lent et égale, des sons étouffés, synthétique et parfois mélodique.
 
@@ -54,8 +54,8 @@ Une série fait avec des thèmes qui sont sous-estimé et un atmosphère qui jou
 
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : faded postcard et Midnight glow
-    - Quel est le lien avec le projet? Des couleurs ternes et froides pour donner un sens de nostalgie mais aussi étrange
-- Typographies (au moins 2 graisses, pour le titre et le générique) : ...
+    - Quel est le lien avec le projet? Des couleurs ternes et froides pour donner un sens de nostalgie mais aussi étrange.
+- Typographies (au moins 2 graisses, pour le titre et le générique) : Typographie "Veilcore" (nommée au même nom de la série et créé par moi), 
     - Quel est le lien avec le projet? ...
 - Ambiance sonore et musique : ...
 
