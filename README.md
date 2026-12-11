@@ -39,14 +39,14 @@ Ce qui est important pour ce public : L'action, thème de trauma, horreur
 - **Le personnage principal** :
     - Description (physique et psychologique) : Garçon de 14 ans, il est 165 cm de hauteur, cheveux court châtain clair et des franges qui cache ses yeux, une peau pâle et des yeux bleu-vert. Il est introverti, prudent et il essaye de garder son courage même quand il a peur.
     - Son désir (ce qu'il veut) : Vivre une vie normale et sans soucie.
-    - Son besoin (ce qu'il lui faut) : ...
-    - Son évolution : ...
-- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : ...
-- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : ...
+    - Son besoin (ce qu'il lui faut) : Le couteau automatique pour tuer Glytch
+    - Son évolution : Plus confidant et courageux pour aider des personnes mais il développe la scopophobie, la peur de se faire regarder ou fixé.
+- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : Entre le monde moderne au États-Unis en 2003 et le monde de Veilcore. Il y a des monstres et entités du monde de Veilcore. 
+- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : Un cadrage d'ensemble et plan moyen, un éclairage sombre et neutre, un rythme lent et égale, des sons étouffés, synthétique et parfois mélodique.
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Une série fait avec des thèmes qui sont sous-estimé et un atmosphère qui joue avec nos émotions et nos penser psychologique.
 
 ## 3. La direction artistique (moodboard)
 
