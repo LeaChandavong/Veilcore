@@ -55,8 +55,8 @@ Une série fait avec des thèmes qui sont sous-estimé et un atmosphère qui jou
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : faded postcard et Midnight glow
     - Quel est le lien avec le projet? Des couleurs ternes et froides pour donner un sens de nostalgie mais aussi étrange.
-- Typographies (au moins 2 graisses, pour le titre et le générique) : Typographie "Veilcore" (nommée au même nom de la série et créé par moi), 
-    - Quel est le lien avec le projet? ...
+- Typographies (au moins 2 graisses, pour le titre et le générique) : Typographie "Veilcore" (nommée au même nom de la série et créé par moi) utilisé pour le titre, toute en majuscule et le générique en minuscule.
+    - Quel est le lien avec le projet? C'est une typographie fait spécifiquement pour Veilcore qui convient à un sens étrange et horreur.
 - Ambiance sonore et musique : ...
 
 ## 4. Le scénarimage
