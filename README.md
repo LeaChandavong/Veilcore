@@ -51,6 +51,7 @@ Une série fait avec des thèmes qui sont sous-estimé et un atmosphère qui jou
 ## 3. La direction artistique (moodboard)
 
 <img width="736" height="1308" alt="télécharger" src="https://github.com/user-attachments/assets/057b8f18-13ea-4def-b60b-d3dc9bb0fd44" />
+Photos de Pinterest
 
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : faded postcard et Midnight glow
