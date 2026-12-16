@@ -1,6 +1,6 @@
 # Veilcore
 
-Phrase choc : ...
+Phrase choc : Tristan est un garcon 
 
 - Type de projet : Série animation 2D
 - Auteur : Lea Chandavong
