@@ -1,6 +1,6 @@
 # Veilcore
 
-Phrase choc : Tristan voulait seulement vivre une vie tranquille mais, il se retrouve aussitôt dans un autre monde remplie de monstres et entités.
+Phrase choc : Les yeux sont les fenêtres de nos peur.
 
 - Type de projet : Série animation 2D
 - Auteur : Lea Chandavong
