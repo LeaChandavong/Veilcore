@@ -115,7 +115,7 @@ Insérez l'image ici
 | 2 | Colorisation plus détaillé |
 | 3 | Animation plus fluide, des effets et plus de épisodes |
 
-- Promotion de la campagne (1 stratégie) : bande-annonce (pourquoi elle rejoint le public cible : Pour attirer l'attention)
+- Promotion de la campagne (1 stratégie) : bande-annonce sur YouTube (pourquoi elle rejoint le public cible) : Les adolescents et plus sont souvent sur YouTube.
 
 ## 7. La conclusion
 
