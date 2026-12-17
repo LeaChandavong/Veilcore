@@ -11,7 +11,7 @@ Phrase choc : Tristan voulait seulement vivre une vie tranquille mais, il se ret
 
 Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : 16+
 
-Ce qui est important pour ce public : L'action, thème de trauma, horreur
+Ce qui est important pour ce public : L'action, thème de phobie, horreur
 
 ### La concurrence
 
