@@ -113,7 +113,7 @@ Insérez l'image ici
 |---|---|
 | 1 | Animation simple et fluide |
 | 2 | Colorisation plus détaillé |
-| 3 | Animation plus fluide, des effets et plus de épisodes |
+| 3 | Animation plus fluide et des effets |
 
 - Promotion de la campagne (1 stratégie) : bande-annonce sur YouTube (pourquoi elle rejoint le public cible) : Les adolescents et plus sont souvent sur YouTube.
 
