@@ -64,7 +64,7 @@ Photos de Pinterest
 
 <img width="4776" height="1273" alt="image" src="https://github.com/user-attachments/assets/8ff1dcae-19c1-4f68-a3e2-7e5d02572df2" />
 
-- Scène 1 : ... (cadrage, éclairage, son)
+- Scène 1 : Plan taille, lumière froide, (cadrage, éclairage, son)
 - Scène 2 : ...
 - Scène 3 : ...
 
