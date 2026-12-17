@@ -77,36 +77,36 @@ Insérez l'image ici
 - Tâche : Scénario et découpage technique
 - Tâche : Storyboard et moodboard
 - Tâche : Casting des doubleurs de voix et le budget
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Intervenants : Scénariste, scénarimagiste, directeur de casting
+- Livrable de fin de phase : préproduction
 
 ### Production
 
 - Tâche : Tournage des sons
 - Tâche : animation
 - Tâche : Direction des acteurs
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Intervenants : Ingénieur en son, animateur, directeur de casting
+- Livrable de fin de phase : Production
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Montage image et son
+- Tâche : Colorisation
+- Tâche : Mixage, générique et rendu final
+- Intervenants : Monteur, coloriste, mixeur, réalisateur
+- Livrable de fin de phase : Postproduction
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Diffusion
+- Tâche : Promotion
+- Tâche : Gestion des droits et archivage
+- Intervenants : Producteur, réalisateur
+- Livrable (ou mesure de succès) : Opération
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
+- Risque 1 : Pertes de données (solution : sauvegarder le travail dans une autre logiciel )
 - Risque 2 : ... (solution : ...)
 
 ## 6. Le plan de financement
