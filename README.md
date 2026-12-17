@@ -125,6 +125,6 @@ Insérez l'image ici
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par moi et pinterest, 
-- « Titre de la musique », par ..., [Source](lien), [Licence](lien)
+- « Veilcore », par moi et pinterest, 
+- « Dreamcore/liminal space », par ???, [Youtube]([lien](https://youtu.be/C2wLugCw4YA)), [Youtube]([[lien]](https://youtu.be/ZYjFf0H_9aw)), [Youtube]([[[lien]](https://youtu.be/sJnsxAF6Zoo)) [Licence](lien)
 - Contenu généré par IA : outil et version, requête utilisée : aucun
