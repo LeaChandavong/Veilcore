@@ -64,8 +64,8 @@ Photos de Pinterest
 
 <img width="4776" height="1273" alt="image" src="https://github.com/user-attachments/assets/8ff1dcae-19c1-4f68-a3e2-7e5d02572df2" />
 
-- Scène 1 : Plan taille, lumière froide, (cadrage, éclairage, son)
-- Scène 2 : ...
+- Scène 1 : Plan taille, lumière froide, son doux et étrange (cadrage, éclairage, son)
+- Scène 2 : gros plan
 - Scène 3 : ...
 
 ## 5. Le plan de développement
@@ -76,7 +76,7 @@ Photos de Pinterest
 - Tâche : Storyboard et moodboard
 - Tâche : Casting des doubleurs de voix et le budget
 - Intervenants : Scénariste, scénarimagiste, directeur de casting
-- Livrable de fin de phase : préproduction
+- Livrable de fin de phase : Équipe de développement
 
 ### Production
 
@@ -84,7 +84,7 @@ Photos de Pinterest
 - Tâche : animation
 - Tâche : Direction des acteurs
 - Intervenants : Ingénieur en son, animateur, directeur de casting
-- Livrable de fin de phase : Production
+- Livrable de fin de phase : 3 épisodes animations fini
 
 ### Postproduction
 
@@ -92,7 +92,7 @@ Photos de Pinterest
 - Tâche : Colorisation
 - Tâche : Mixage, générique et rendu final
 - Intervenants : Monteur, coloriste, mixeur, réalisateur
-- Livrable de fin de phase : Postproduction
+- Livrable de fin de phase : 1 saison fini
 
 ### Opération
 
@@ -100,7 +100,7 @@ Photos de Pinterest
 - Tâche : Promotion
 - Tâche : Gestion des droits et archivage
 - Intervenants : Producteur, réalisateur
-- Livrable (ou mesure de succès) : Opération
+- Livrable (ou mesure de succès) : Gros budget
 
 ### Les risques
 
