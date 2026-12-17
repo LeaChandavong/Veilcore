@@ -62,7 +62,7 @@ Photos de Pinterest
 ## 4. Le scénarimage
 
 
-Insérez l'image ici
+<img width="4776" height="1273" alt="image" src="https://github.com/user-attachments/assets/8ff1dcae-19c1-4f68-a3e2-7e5d02572df2" />
 
 - Scène 1 : ... (cadrage, éclairage, son)
 - Scène 2 : ...
