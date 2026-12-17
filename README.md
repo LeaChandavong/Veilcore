@@ -72,33 +72,33 @@ Photos de Pinterest
 
 ### Préproduction
 
-- Tâche : Scénario et découpage technique
-- Tâche : Storyboard et moodboard
+- Tâche : Concept des personages et environement
+- Tâche : Scénarimage
 - Tâche : Casting des doubleurs de voix et le budget
 - Intervenants : Scénariste, scénarimagiste, directeur de casting
 - Livrable de fin de phase : Équipe de développement
 
 ### Production
 
-- Tâche : Tournage des sons
-- Tâche : animation
+- Tâche : Animation
 - Tâche : Direction des acteurs
+- Tâche : Tournage des sons
 - Intervenants : Ingénieur en son, animateur, directeur de casting
 - Livrable de fin de phase : 3 épisodes animations fini
 
 ### Postproduction
 
-- Tâche : Montage image et son
+- Tâche : Montage des effets
 - Tâche : Colorisation
-- Tâche : Mixage, générique et rendu final
+- Tâche : Mixage et rendu final
 - Intervenants : Monteur, coloriste, mixeur, réalisateur
 - Livrable de fin de phase : 1 saison fini
 
 ### Opération
 
 - Tâche : Diffusion
-- Tâche : Promotion
-- Tâche : Gestion des droits et archivage
+- Tâche : Promotion sur Youtube
+- Tâche : Gestion des droits
 - Intervenants : Producteur, réalisateur
 - Livrable (ou mesure de succès) : Gros budget
 
@@ -111,9 +111,9 @@ Photos de Pinterest
 
 | Palier | Récompense |
 |---|---|
-| 1 | Animation simple et fluide |
-| 2 | Colorisation plus détaillé |
-| 3 | Animation plus fluide et des effets |
+| 1 | Mini-film spéciale/bonus |
+| 2 | Art book et Posters |
+| 3 | Figurines et Merch |
 
 - Promotion de la campagne (1 stratégie) : bande-annonce sur YouTube (pourquoi elle rejoint le public cible) : Les adolescents et plus sont souvent sur YouTube.
 
