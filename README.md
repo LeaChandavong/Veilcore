@@ -125,6 +125,6 @@ Insérez l'image ici
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par moi et pinterest, [Source](lien), [Licence](lien)
+- « Titre de l'image », par moi et pinterest, 
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
 - Contenu généré par IA : outil et version, requête utilisée : aucun
