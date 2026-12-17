@@ -28,7 +28,6 @@ Ce qui est important pour ce public : L'action, thème de trauma, horreur
 
 ### Les éléments importants appliqués au projet
 
-<!-- Les 5 éléments importants en audiovisuel : concept et audience, intrigue, personnages, univers, direction cinématographique -->
 
 - **Le concept et l'audience** : comment le ton, la durée et le format conviennent au public : Ça captive et immerse l'audience et la durée les absorbes pour s'accrocher à l'histoire et les personnages.
 - **L'intrigue** :
@@ -58,11 +57,10 @@ Photos de Pinterest
     - Quel est le lien avec le projet? Des couleurs ternes et froides pour donner un sens de nostalgie mais aussi étrange.
 - Typographies (au moins 2 graisses, pour le titre et le générique) : Typographie "Veilcore" (nommée au même nom de la série et créé par moi) utilisé pour le titre, toute en majuscule et le générique en minuscule.
     - Quel est le lien avec le projet? C'est une typographie fait spécifiquement pour Veilcore qui convient à un sens étrange et horreur.
-- Ambiance sonore et musique : Ambiance mystérieux et une musique sinitre et dense
-
+- Ambiance sonore et musique :[ Ambiance mystérieux et une musique sinitre et dense
+](https://youtube.com/playlist?list=PLDnkkFPFPtmj4eJNpg6GpoPYQGCdwnhjl&si=8pGc4fUKOY_8ZHlj)
 ## 4. Le scénarimage
 
-<!-- Les scènes clés -->
 
 Insérez l'image ici
 
@@ -107,26 +105,26 @@ Insérez l'image ici
 ### Les risques
 
 - Risque 1 : Pertes de données (solution : sauvegarder le travail dans une autre logiciel )
-- Risque 2 : ... (solution : ...)
+- Risque 2 : Pas assez de budget (solution : demande de don pour réaliser le projet)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Animation simple et fluide |
+| 2 | Colorisation plus détaillé |
+| 3 | Animation plus fluide, des effets et plus de épisodes |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : bande-annonce (pourquoi elle rejoint le public cible : Pour attirer l'attention)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : thème d'horreur
+- Ce qui le distingue de la concurrence : Une série d'animation horreur
+- Pourquoi il pourrait attirer des contributeurs : concept méconnu
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
+- « Titre de l'image », par moi et pinterest, [Source](lien), [Licence](lien)
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : aucun
