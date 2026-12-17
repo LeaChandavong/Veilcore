@@ -65,8 +65,8 @@ Photos de Pinterest
 <img width="4776" height="1273" alt="image" src="https://github.com/user-attachments/assets/8ff1dcae-19c1-4f68-a3e2-7e5d02572df2" />
 
 - Scène 1 : Plan taille, lumière froide, son doux et étrange (cadrage, éclairage, son)
-- Scène 2 : gros plan
-- Scène 3 : ...
+- Scène 2 : gros plan, lumière sombre, son lourd et intense
+- Scène 3 : Plan d'ensemble, lumière chaud, son doux et mystérieux
 
 ## 5. Le plan de développement
 
