@@ -1,6 +1,6 @@
 # Veilcore
 
-Phrase choc : Tristan est un garçon de 14 ans qui se retrouve dans un autre monde remplie de monstres et entités.
+Phrase choc : Tristan voulait seulement vivre une vie tranquille mais, il se retrouve aussitôt dans un autre monde remplie de monstres et entités.
 
 - Type de projet : Série animation 2D
 - Auteur : Lea Chandavong
